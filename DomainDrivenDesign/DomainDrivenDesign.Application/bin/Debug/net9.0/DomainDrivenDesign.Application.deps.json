@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "DomainDrivenDesign.Application/1.0.0": {
+        "dependencies": {
+          "DomainDrivenDesign.Domain": "1.0.0"
+        },
+        "runtime": {
+          "DomainDrivenDesign.Application.dll": {}
+        }
+      },
+      "DomainDrivenDesign.Domain/1.0.0": {
+        "runtime": {
+          "DomainDrivenDesign.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DomainDrivenDesign.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DomainDrivenDesign.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

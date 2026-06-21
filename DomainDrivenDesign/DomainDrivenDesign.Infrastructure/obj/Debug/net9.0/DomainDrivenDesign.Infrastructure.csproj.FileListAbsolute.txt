@@ -1,0 +1,17 @@
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\bin\Debug\net9.0\DomainDrivenDesign.Infrastructure.deps.json
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\bin\Debug\net9.0\DomainDrivenDesign.Infrastructure.dll
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\bin\Debug\net9.0\DomainDrivenDesign.Infrastructure.pdb
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\bin\Debug\net9.0\DomainDrivenDesign.Application.dll
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\bin\Debug\net9.0\DomainDrivenDesign.Domain.dll
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\bin\Debug\net9.0\DomainDrivenDesign.Application.pdb
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\bin\Debug\net9.0\DomainDrivenDesign.Domain.pdb
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDrivenDesign.Infrastructure.csproj.AssemblyReference.cache
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDrivenDesign.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDrivenDesign.Infrastructure.AssemblyInfoInputs.cache
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDrivenDesign.Infrastructure.AssemblyInfo.cs
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDrivenDesign.Infrastructure.csproj.CoreCompileInputs.cache
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDr.7A468C05.Up2Date
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDrivenDesign.Infrastructure.dll
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\refint\DomainDrivenDesign.Infrastructure.dll
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\DomainDrivenDesign.Infrastructure.pdb
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Infrastructure\obj\Debug\net9.0\ref\DomainDrivenDesign.Infrastructure.dll

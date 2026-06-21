@@ -1,0 +1,11 @@
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Domain\bin\Debug\net9.0\DomainDrivenDesign.Domain.deps.json
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Domain\bin\Debug\net9.0\DomainDrivenDesign.Domain.dll
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Domain\bin\Debug\net9.0\DomainDrivenDesign.Domain.pdb
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Domain\obj\Debug\net9.0\DomainDrivenDesign.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Domain\obj\Debug\net9.0\DomainDrivenDesign.Domain.AssemblyInfoInputs.cache
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Domain\obj\Debug\net9.0\DomainDrivenDesign.Domain.AssemblyInfo.cs
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Domain\obj\Debug\net9.0\DomainDrivenDesign.Domain.csproj.CoreCompileInputs.cache
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Domain\obj\Debug\net9.0\DomainDrivenDesign.Domain.dll
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Domain\obj\Debug\net9.0\refint\DomainDrivenDesign.Domain.dll
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Domain\obj\Debug\net9.0\DomainDrivenDesign.Domain.pdb
+D:\test\DDD\DomainDrivenDesign\DomainDrivenDesign.Domain\obj\Debug\net9.0\ref\DomainDrivenDesign.Domain.dll

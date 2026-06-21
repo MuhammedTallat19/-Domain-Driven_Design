@@ -1,0 +1,72 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "DomainDrivenDesign.Console/1.0.0": {
+        "dependencies": {
+          "DomainDrivenDesign.Application": "1.0.0",
+          "DomainDrivenDesign.Infrastructure": "1.0.0"
+        },
+        "runtime": {
+          "DomainDrivenDesign.Console.dll": {}
+        }
+      },
+      "DomainDrivenDesign.Application/1.0.0": {
+        "dependencies": {
+          "DomainDrivenDesign.Domain": "1.0.0"
+        },
+        "runtime": {
+          "DomainDrivenDesign.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "DomainDrivenDesign.Domain/1.0.0": {
+        "runtime": {
+          "DomainDrivenDesign.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "DomainDrivenDesign.Infrastructure/1.0.0": {
+        "dependencies": {
+          "DomainDrivenDesign.Application": "1.0.0"
+        },
+        "runtime": {
+          "DomainDrivenDesign.Infrastructure.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DomainDrivenDesign.Console/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DomainDrivenDesign.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DomainDrivenDesign.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "DomainDrivenDesign.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
